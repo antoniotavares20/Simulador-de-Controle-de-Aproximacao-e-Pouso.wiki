@@ -18,9 +18,13 @@ _O presente trabalho propõe um modelo para simulação de pouso para diferentes
 ## 1.Introdução
 
 O congestionamento das aeronaves, principalmente nas fases de aproximação e pouso impacta na organização e nas principais atividades dos complexos sistemas aeroportuários. Esta situação deve ser levada em consideração devido aos constantes congestionamentos e atrasos que podem ocorrer pela falta de capacidade destes ambientes de atender essa demanda (Piera, A Miquel, 2011).
+
 O ambiente onde ocorrem os procedimentos de pouso são representados por modelos que devem verificar inúmeras possibilidades de riscos inerentes.  Congestionamentos, atrasos, consumo de combustível, a segurança  dos agentes envolvidos são aspectos que influenciam nas decisões acerca do controle do tráfego aéreo (ANAC, RBAC nº 153, Em. nº 01,  2015).
+
 Modelos de treinamentos e as atividades da gestão de voo são complexas, dentro de um ambiente que deve incluir o controle de aproximação e pouso de várias aeronaves  (ICAO, 2016). Modelos simplificados podem colaborar para um entendimento inicial das atividades que existem em um sistema aeroportuário, sem levar em conta o excesso de regras e regulamentos que envolve a gestão de pouso.
+
 A partir disso, o objetivo deste trabalho é propor um modelo simplificado para ajudar as pessoas a entenderem a dinâmica de aproximação e pouso por meio de simulação. 
+
 O trabalho está estruturado da seguinte maneira: A seção 2 apresenta trabalhos relacionados, a seção 3 metodologia, definição dos agentes e do ambiente, a seção 4 o controle de aproximação e pouso, a seção 5 avaliação dos resultados e em seguida, na seção 6, a conclusão e sugestões para estudos futuros.
 
 ## Trabalhos Relacionados
@@ -28,11 +32,13 @@ O trabalho está estruturado da seguinte maneira: A seção 2 apresenta trabalho
 Piera, A Miquel (2013) apresenta uma análise de mecanismos e causas que ajudam o reduzir as ineficiências do transporte, além de aspectos econômicos e sustentáveis de sistemas aéreos. As causas se referem a problemas futuros que possam afetar dramaticamente a capacidade de diferentes aeroportos, e que podem encontradas com a utilização de ferramentas e ajudar a melhorar as operações do gerenciamento de tráfego aéreo.
 
 Herrera, Alfonso (2011) sugere o uso de estratégias para atender os procedimentos de pouso de aeronaves que entram em congestionamento, com a finalidade de ordenar e melhorar as operações do ambiente a partir de um algoritmo criado em base em heurísticas, e que descreve uma possível solução com regras e políticas a serem aplicadas em sistemas aeroportuários. 
+
 Chen (2010) apresenta um algoritmo, baseado em agente inteligente para apoiar nas atividades de taxiamento, que otimiza as rotas das aeronaves. O sistema de agentes é projetado para pesquisar as janelas do tempo livre, de modo a descobrir as melhores rotas de rodagem para as aeronaves. Os resultados da simulação mostram que o tempo médio de rodagem de aeronaves é significativamente reduzido comparando-se com o fixo pré-selecionado algoritmo de trajeto de rodagem, e o tempo de rodagem pode ser salvo até 19,6% no máximo. O Presente trabalho visa empregar práticas e regras que ajudem a reduzir o gargalo.
 
 Bennel e Mohammad (2013) sugerem ferramentas para agendamento de pouso  e aterrissagem de aeronaves em uma determinada pista. Desta forma, são sugeridas restrições ao pouso de aeronaves, propondo então um algoritmo que ajude a organizar um sistema aeroportuario.
 
 Pamplona e Oliveira (2015) citam os prejuízos, tanto para empresas quanto para passageiros, causados por atrasos em vôos, citam algumas de suas possíveis causas, e sugerem que fatores como, dentre outros, falta de planejamento operacional, podem acarretar prejuízos de bilhões de dólares para as empresas envolvidas neste tipo de operação.
+
 Weigang Et al (2010) faz uma análise do gerenciamento do fluxo do tráfego aéreo como componente estratégico do gerenciamento do tráfego aéreo. Traz análises sobre o gerenciamento deste ambiente no cenário americano, comparam com o cenário atual brasileiro e sugerem caminhos, práticas e estratégias a serem adotadas para aperfeiçoar o sistema nacional.
 O presente trabalho visa sugerir um sistema simplificado para pousos de aeronaves e também de aproximação de forma reativa, demonstrando de forma simplificada as operações que ocorrem em um ambiente aeroportuário a partir de um simulador que agregue heurísticas importantes e de fácil entendimento.  
 
@@ -52,7 +58,9 @@ As Regras para modelagem e definição do ambiente seguem recomendações da (AN
 
 ## 4. Controle de aproximação e pouso
 
-No modelo sugerido, assim que a aeronave adentrar no perímetro do controle de aproximação do aeroporto, o agente controlador de vôo verificará os parâmetros que têm precedência de acordo com as variáveis definidas para os agentes aeronaves, sendo a prioridade para aeronaves com pouca autonomia e com problemas técnicos como pane mecânica, em seguida na fila de prioridades é verificado o tipo e modelo da aeronave (ICAO, 2016). Essas informações são usadas para a formação da fila de pouso de forma a otimizar o processo, em casos em que as aeronaves venham a subir na fila de prioridade, seu sucessor deverá fazer uma espiral dentro do raio de controle de aproximação e novamente receber instruções do agente controlador para adentrar na fila (Piera, A Miquel, 2013).
+No modelo sugerido, assim que a aeronave adentrar no perímetro do controle de aproximação do aeroporto, o agente controlador de vôo verificará os parâmetros que têm precedência de acordo com as variáveis definidas para os agentes aeronaves, sendo a prioridade para aeronaves com pouca autonomia e com problemas técnicos como pane mecânica, em seguida na fila de prioridades é verificado o tipo e modelo da aeronave (ICAO, 2016).
+
+informações são usadas para a formação da fila de pouso de forma a otimizar o processo, em casos em que as aeronaves venham a subir na fila de prioridade, seu sucessor deverá fazer uma espiral dentro do raio de controle de aproximação e novamente receber instruções do agente controlador para adentrar na fila (Piera, A Miquel, 2013).
 
 Esse processo visa reduzir a formação de gargalos, situação em que várias aeronaves solicitam pouso simultaneamente, inviabilizando o taxiamento na pista, o que afeta diretamente a segurança das aeronaves, já que a maior ocorrência de acidentes em aeroportos envolve o taxiamento na pista.  
 
