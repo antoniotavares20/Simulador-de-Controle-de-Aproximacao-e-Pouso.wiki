@@ -4,8 +4,8 @@ da Universidade Federal de Goiás(UFG).
 
 **Artefatos**
 
-Modelagem-do-SMA
+[Modelagem-do-SMA](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/wiki/Modelagem-do-SMA)
 
-Projeto-de-Pesquisa
+[Projeto-de-Pesquisa](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/wiki/Projeto-de-Pesquisa)
 
-Manual-do-desenvolvedor
+[Manual-do-desenvolvedor](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/wiki/Manual-do-desenvolvedor)
