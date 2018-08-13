@@ -39,12 +39,16 @@ DIMENSÃO DO LIMITE DO NÍVEL DE VOO: <br/>
 FAIXA DE TAXI: 10,5 m <br/>
 </p>
 
+
+![Objetivos SMA](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/OBETIVOS.png)
+
+
 **Definição das Métricas do ambiente do design**
 
 ![Metricas](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/METRICAS.png)
 
 
-![Objetivos SMA](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/OBETIVOS.png)
+
 
 ![Responsabilidades ](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES-SINGLETON.png)
 
