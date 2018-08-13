@@ -2,7 +2,7 @@
 <p>
 As Regras para modelagem e definição do ambiente seguem recomendações da (ANAC), conforme estipulado no Regulamento de Brasileiro da Aviação Civil. Sendo aplicado o seguinte cenário, hipotético, para atuação do SMA.
 No Projeto a definição do ambiente ao qual os agentes situados, para definir a maneira de atuar e de perceber as alterações do meio ambiente, foi classificado da seguinte forma: <br/>
-**Acessível**: haja vista que todos as percepções(por meio de sensores) do agente ajudam a verificar aspectos relevantes para as escolhas eficientes das ações. <br/>
+**Acessível**  : Todos as percepções(por meio de sensores) do agente ajudam a verificar aspectos relevantes para as escolhas eficientes das ações. <br/>
 **Determinístico** : as características do ambiente serem modificadas constantemente, como condições temporais, direção de vento entre outros. <br/>
 **Não-episódico**: Onde as condições  do ambiente, dos agentes, e as mudanças que ocorrem no cenário e o esforço para um agente se adaptar, dessa forma, as ações depende de uma sequencia de fatores. <br/>
 Como todos agentes, deliberam, coordenam ,e desempenham ações ou recomendação no cenário o ambiente é **dinâmico**. Como todas as ações tem que ser definidas, trata ta se de um ambiente a agente pode desempenhar e perceber funções dinâmicas.
