@@ -9,7 +9,7 @@ Caixa Postal S/N – – Goiânia, GO – Brasil
 
 **Abstract**.
 
-_The present work proposes a model for landing simulation for different types of aircraft aiming to attack the problem in the bottleneck for landing and approach control. In real environments, the logistics are complex and with many variables, which makes the scenario conducive to the formation of bottlenecks that causes queues to lose time. the model proposed in the paper aims to limit the scope to some variables simplifying the environment. _
+_The present work proposes a model for landing simulation for different types of aircraft aiming to attack the problem in the bottleneck for landing and approach control. In real environments, the logistics are complex and with many variables, which makes the scenario conducive to the formation of bottlenecks that causes queues to lose time. the model proposed in the paper aims to limit the scope to some variables simplifying the environment._
 
 **Resumo**.
 
