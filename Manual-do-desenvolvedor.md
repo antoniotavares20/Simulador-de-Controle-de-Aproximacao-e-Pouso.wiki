@@ -35,7 +35,7 @@ Referência :  IDE utilizada[Eclipse IDE for Java and DSL Developers](https://ww
 
 ## Arquitetura do Sistema
 
-![](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES-SINGLETON.png)
+![](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES.png)
 
 ## Dinâmica das Mensagens
 
