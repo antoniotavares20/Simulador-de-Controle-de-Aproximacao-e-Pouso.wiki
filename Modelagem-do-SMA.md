@@ -1,12 +1,12 @@
 **Modelagem SMA**
-<p>
-As Regras para modelagem e definição do ambiente seguem recomendações da (ANAC), conforme estipulado no Regulamento de Brasileiro da Aviação Civil. Sendo aplicado o seguinte cenário, hipotético, para atuação do SMA.
+
+Regras para modelagem e definição do ambiente seguem recomendações da (ANAC), conforme estipulado no Regulamento de Brasileiro da Aviação Civil. Sendo aplicado o seguinte cenário, hipotético, para atuação do SMA.
 No Projeto a definição do ambiente ao qual os agentes situados, para definir a maneira de atuar e de perceber as alterações do meio ambiente, foi classificado da seguinte forma: <br/>
-**Acessível  **: Todos as percepções(por meio de sensores) do agente ajudam a verificar aspectos relevantes para as escolhas eficientes das ações. <br/>
+
+**Acessível**: Todos as percepções(por meio de sensores) do agente ajudam a verificar aspectos relevantes para as escolhas eficientes das ações. <br/>
 **Determinístico** : as características do ambiente serem modificadas constantemente, como condições temporais, direção de vento entre outros. <br/>
 **Não-episódico**: Onde as condições  do ambiente, dos agentes, e as mudanças que ocorrem no cenário e o esforço para um agente se adaptar, dessa forma, as ações depende de uma sequencia de fatores. <br/>
 Como todos agentes, deliberam, coordenam ,e desempenham ações ou recomendação no cenário o ambiente é **dinâmico**. Como todas as ações tem que ser definidas, trata ta se de um ambiente a agente pode desempenhar e perceber funções dinâmicas.
-<p/>
 
 ![TMA](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/IMG-20171014-WA0090.jpg)
 
@@ -52,17 +52,26 @@ FAIXA DE TAXI: 10,5 m <br/>
 
 ![Metricas](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/METRICAS.png)
 
+**Missão atribuída e objetivos**
+
+A partir do objetivo principal é possível identificar os seguintes sub-objetivos <br>
+
 ![Objetivos SMA](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/OBETIVOS.png)
 
-<p>
+**sub-objetivos**
+
 A partir da identificação dos sub-objetivos é possível verificar a necessidade dos seguintes agentes para o cumprimento da missão principal.<br/>
 Como as aeronaves já se encontrão no espaço aéreo controlado espera-se que:<br/>
 1 – A aeronave já tenha um agente controlador responsáveis por suas atividades no ambiente de tarefa.<br/>
 2 – O plano de voo, já é uma condição esperada pelo agente do aeródromo, no entanto aeronaves em casos especiais (como por exemplo: em pane, com problemas de combustível, entre outros) devem ser tratados pela gestão de voo.<br/> 
-<p/>
+
 
 ![Responsabilidades ](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES-SINGLETON.png)
 
+
+**Definição das responsabilidades**
+
+Os agentes são definidos da seguinte maneira: [A] Agente aeronave com as seguintes  funções de codificação: Negociar procedimentos (Regras de navegação do aeródromo) para o pouso. [B] Agente controlador: Funções de codificação: Negociar procedimentos (Regras de navegação do aeródromo) para o pouso, notificar ações a serem tomada pelo receptor como confirmar o recebimento das regras antes da entrada no aeródromo, negociar a disponibilidade do aeródromo para pouso. A figura 2 abaixo demonstra os agentes do simulador.
 
 
 ![responsabilidades ](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES.png)
