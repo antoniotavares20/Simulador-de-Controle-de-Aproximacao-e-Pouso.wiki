@@ -47,9 +47,15 @@ FAIXA DE TAXI: 10,5 m <br/>
 
 ![Metricas](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/METRICAS.png)
 
-
-
+<p>
+A partir da identificação dos sub-objetivos é possível verificar a necessidade dos seguintes agentes para o cumprimento da missão principal.<br/>
+Como as aeronaves já se encontrão no espaço aéreo controlado espera-se que:<br/>
+1 – A aeronave já tenha um agente controlador responsáveis por suas atividades no ambiente de tarefa.<br/>
+2 – O plano de voo, já é uma condição esperada pelo agente do aeródromo, no entanto aeronaves em casos especiais (como por exemplo: em pane, com problemas de combustível, entre outros) devem ser tratados pela gestão de voo.<br/> 
+<p/>
 
 ![Responsabilidades ](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES-SINGLETON.png)
+
+
 
 ![responsabilidades ](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/RESPONSABILIDADES.png)
