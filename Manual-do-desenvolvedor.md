@@ -12,7 +12,7 @@ Este documento visa apresentar recomendações para o entendimento e/ou manuten�
 
 ## Dinâmica das Mensagens
 
-
+![Dinâmica das mensagens dos agentes](https://github.com/antoniotavares20/Simulador-de-Controle-de-Aproximacao-e-Pouso/blob/master/img/_20180812_234238.JPG)
 
 
 
